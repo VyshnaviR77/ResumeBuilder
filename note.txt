@@ -1,0 +1,25 @@
+- install material UI, react icons, link bootsrap, link googlefonts,create the needed folders and files, install react-router-dom
+- wrap the app selector in main.jsx in browserRouter
+- set the path for all pages in appjsx using Routes and Route
+- aftter setting path for all the pages, then set path for pagenotfound, for that, give path as '/*'
+- give header and footer in app.jsx.
+- get navbar from materialui
+- we can also get icons from materialui, for that we should install that in the project
+- use tooltip from material ui to display content when hover, eithet give the content in title, or store it in a variable use that
+- use link tag to redirect from one page to another, it is provided by react router dom
+- use 'box' from materialui instead of 'div'
+- use 'paper' from materialui to place text contents
+- use 'steper' fom materialui
+- 'divider' from material Ui
+- jsonserver: to create fake restAPI by running json file locally
+    - create another folder for backend, and run 'npm init'.Then install json-server, 'npm i json-server', then create json file.
+    - json data, is object where keys should be string
+    - command to run json file locally: 'npx json-server db.json'
+    - in frontend folder install 'npm i axios', to do api calls like fetch.
+    - sweetAlert: to show alert, install it 'npm install 'sweetalert'.
+    - html2canvas library:-js library covert the html element into a image, 
+            - first install it in frontend: commad is "npm  i html2canvas jspdf"
+
+
+  - to deploy the  uninstall current version of json "npm uninstall json-server" 
+  - to install current version" npm i json-server@0.17.0"         
